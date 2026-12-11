@@ -2,6 +2,7 @@ import type { Artwork } from "@/lib/artworks";
 import {
   artworkSets,
   bodyOfWaterWorks,
+  bodyOfWaterEarlierWorks,
   miscarriageWorks,
   phaseFrames,
   mariaWorks,
@@ -283,12 +284,15 @@ export const museumWorks: MuseumWork[] = [
     question:
       "What happens when we stop resisting transformation and begin moving with it?",
     exhibition: bodyOfWaterWorks,
-    // Archive: the installed seven, then the further frames.
+    // Archive: the installed ten (the waterline edit, December 2026), then the
+    // earlier black-and-white edit, then the further frames from that edit.
     archive: bodyOfWaterWorks,
-    // Further work (the artist's order, October 22): the surface portrait, then
-    // the three underwater frames; the laughing frame and the wide shot below.
+    // Further work: the earlier installed seven, then (the artist's order,
+    // October 22) the surface portrait, the three underwater frames, the
+    // laughing frame and the wide shot.
     archiveExtra: [
-      { src: "/art/archive/body-of-water/body-of-water-index-02.jpg", alt: "Body of Water, further work. Eyes lowered, shoulders at the surface, her reflection broken below." },
+      ...bodyOfWaterEarlierWorks,
+      { src: "/art/archive/body-of-water/body-of-water-index-02.jpg", breakBefore: true, alt: "Body of Water, further work. Eyes lowered, shoulders at the surface, her reflection broken below." },
       { src: "/art/body-of-water/body-of-water-04.jpg", alt: "Body of Water, further work. Seen from under the water, the face at the surface." },
       { src: "/art/archive/body-of-water/body-of-water-index-05.jpg", alt: "Body of Water, further work. Under the water, the body lit by moving light." },
       { src: "/art/archive/body-of-water/body-of-water-index-12.jpg", alt: "Body of Water, further work. Light through the surface, from below." },

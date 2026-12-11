@@ -17719,8 +17719,9 @@ html[data-daylight="blue"] .vestibule-arrival::after {
   .water-room-installation .art-sequence .artwork-image:nth-child(7) { transform: none !important; }
 }
 
-/* BODY OF WATER — the seven installed frames (all landscape, so each is one
-   long edge wide) hang four to a row, 4 + 3, in the Index and the Archive.
+/* BODY OF WATER — the installed frames (all landscape, so each is one
+   long edge wide) hang four to a row in the Index and the Archive
+   (ten frames since December 2026: 4 + 4 + 2).
    The long edge shrinks just enough for four to fit across. */
 @media (min-width: 681px) {
   .index-work[data-work-id="body-of-water"] .catalog-grid,
@@ -17735,4 +17736,48 @@ html[data-daylight="blue"] .vestibule-arrival::after {
   .archive-work[data-work-id="body-of-water"] > .catalog-grid {
     --edge: min(260px, calc((100cqw - 3 * 1.1rem - 4px) / 4)) !important;
   }
+}
+
+/* BODY OF WATER — the waterline edit (December 2026): ten 16:9 frame grabs.
+   Supersedes the seven-frame position rules above (which sized a splash, a
+   3:2 closing frame and edge shaves). Every frame is the same shape, so the
+   rhythm comes from width and drift only; frame 6, the mirrored float, hangs
+   widest as the hinge of the sequence. */
+.water-room-installation .art-sequence .artwork-image[data-artwork-index] img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 94vh !important;
+  object-fit: contain !important;
+  clip-path: none !important;
+  transform: none !important;
+}
+
+@media (min-width: 681px) {
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="1"] { width: min(84vw, 78rem) !important; transform: translateX(-4vw) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="2"] { width: min(62vw, 56rem) !important; transform: translateX(10vw) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="3"] { width: min(74vw, 68rem) !important; transform: translateX(-8vw) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="4"] { width: min(80vw, 74rem) !important; transform: translateX(5vw) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="5"] { width: min(66vw, 60rem) !important; transform: translateX(-9vw) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="6"] { width: min(94vw, 92rem) !important; transform: translateX(0) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="7"] { width: min(70vw, 64rem) !important; transform: translateX(8vw) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="8"] { width: min(82vw, 76rem) !important; transform: translateX(-5vw) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="9"] { width: min(68vw, 62rem) !important; transform: translateX(7vw) !important; }
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="10"] { width: min(78vw, 72rem) !important; transform: translateX(-2vw) !important; }
+}
+
+@media (max-width: 680px) {
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index] {
+    width: 88vw !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    transform: none !important;
+  }
+}
+
+/* Index + Archive: the ten waterline frames share one shape, which marks the
+   set "uniform" and would fit all ten on a single row. Hang them four to a
+   row instead (the long-edge rule above), as before. */
+.index-work[data-work-id="body-of-water"] .catalog-grid--uniform .catalog-thumb,
+.archive-work[data-work-id="body-of-water"] > .catalog-grid--uniform .catalog-thumb {
+  --fit-edge: 9999px;
 }
