@@ -133,25 +133,28 @@ export const redThreadRetired: Artwork = {
   alt: "Red Thread, earlier closing frame: the figure dissolving as the thread runs toward the camera.",
 };
 
-// Body of Water: the waterline edit (December 2026). Ten unedited frame grabs
-// from video, the camera held at the surface of the Columbia so each frame is
-// split between air and river. Sequence: a distant head behind the swell,
-// surfacing and reflection, the mirrored float (6), the body as horizon, sky.
+// Body of Water: the waterline edit (December 2026), as submitted to Blue Sky's
+// Pacific Northwest Drawers. Ten frames from phone video, the camera held at the
+// surface of the Columbia so each frame splits between air and river. Lightly
+// colour-graded, otherwise unaltered. Sequence: a distant head behind the swell,
+// surfacing and reflection, the mirrored float, the floating body over its
+// shadow, the body as horizon, breast and ridge, under the water (the one
+// vertical frame), and the return with the long reflection.
 // The earlier black-and-white edit moves to the Archive (bodyOfWaterEarlierWorks).
 const bodyOfWaterAlts = [
   "A distant head just above the water, the river swelling toward the camera, the gorge behind.",
-  "Afloat at a distance, her reflection running down through the surface in a broken column.",
   "Shoulders above the waterline, the reflection below, a single bright shape drifting under the surface.",
-  "A wet face close above the surface, its reflection a long column beneath, a hand faint in the water.",
-  "Her head tipped back on the water, its reflection below, a dark ribbed shape floating behind her.",
+  "A wet face close above the surface, looking into the camera, its reflection a long broken column beneath.",
+  "The mouth at the waterline, the face blurred above and its reflection gathered below.",
   "Floating on her back, body and face mirrored upside down in the surface, the gorge reflected too.",
-  "Floating, the face and body along the waterline, a dark shadow beneath in the river.",
-  "The body at the waterline, sloping like the hills behind it, light moving through the water below.",
+  "Floating with eyes closed, face and breast in a haze of light, a dark shadow beneath in the river.",
   "Up close at the surface, the profile and body become a soft horizon against the sky.",
-  "Mostly sky, the face entering the frame from the lower edge.",
+  "At the waterline, a breast rising against the forested ridge, light moving through the water below.",
+  "Under the water, the body and hair in green river light, the surface rippling above.",
+  "Looking back at the camera from the water, a long reflection below, a knee rising like a hill at the edge.",
 ];
 export const bodyOfWaterWorks: Artwork[] = bodyOfWaterAlts.map((alt, i) => ({
-  src: `/art/body-of-water/body-of-water-wl-${String(i + 1).padStart(2, "0")}.jpg`,
+  src: `/art/body-of-water/body-of-water-final-${String(i + 1).padStart(2, "0")}.jpg`,
   alt: `Body of Water, image ${i + 1} of 10. ${alt}`,
 }));
 

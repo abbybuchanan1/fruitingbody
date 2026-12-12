@@ -18,7 +18,7 @@ export const processStatement = [
   "I rarely previsualize individual photographs. I often use video, burst capture, or rapid sequences so the encounter can keep moving without stopping to compose each frame. The camera acts as both mirror and witness. It records what I am doing and returns something I couldn’t fully perceive from inside the experience.",
   "Selection comes afterward. Looking through the images often tells me things I didn’t know while I was making them. The photographs become traces of the encounter and a way of discovering what happened there.",
   "Most images are minimally edited. When blur, distortion, light leaks, reflections, or other accidents belong to the inquiry, I keep them as they were captured. The Fall is a frame from the moment I knocked over my tripod mid-shoot. I hadn’t known how to make an image of Persephone’s descent; looking back through the footage, this frame held the instability of that moment exactly, and I loved that its title became true in more ways than one.",
-  "Body of Water is the exception, with more extensive editing of light, contrast, and sharpness.",
+  "The current Body of Water frames are lightly colour-graded and otherwise unaltered; the glow, blur and doubling come from the water and the lens. The earlier black-and-white edit, now in the Archive, had more extensive editing of light, contrast, and sharpness.",
   "A Miscarriage and Phase were made with tintype-style editing techniques I learned from photographer Catherine Just.",
   "Hades and The Return, from This Morning I Was Gathering Daffodils, are digital collages built from my own photographic footage. Their color and tone draw on Renaissance and Baroque painting.",
 ];
@@ -83,8 +83,9 @@ export const reflections: Record<string, string[]> = {
     "The camera gave me a small amount of distance. I think part of that distance was protective: I could be the person in the experience and, for moments, also the observer of it. Much of what I now understand about the work came years later.",
   ],
   "body-of-water": [
-    "Body of Water first emerged as an extension of My Body Is the Land I’m From. I entered the water still thinking about the body and landscape as parts of the same living system.",
-    "Once I began working in water, the terms of the work changed. Water stopped functioning as setting and became a condition the body had to enter: permeability, movement, buoyancy, exchange, surrender, response. There is pleasure in that surrender for me—not as display, but in the bodily experience of no longer resisting every force acting on me.",
+    "Body of Water is a series of self-portraits made in the Columbia River, with the camera held at the waterline. Each frame splits between air and river. The moving surface doubles my body, breaks it, turns it upside down and folds it into the hills behind. I don’t decide which.",
+    "I shoot phone video and pull single frames afterward. The frames are lightly colour-graded and otherwise unaltered. The glow, blur and doubling come from the water and the lens, not from editing.",
+    "For twenty years I worked as a massage therapist, knowing bodies through touch. In the water I stop managing my own. Buoyancy, current and light do the shaping, and I follow.",
   ],
   "red-thread": [
     "The current Red Thread edit brings together work originally developed across three related series: Red Thread, It Was Shelter Before It Was a Lie, and Unravel.",

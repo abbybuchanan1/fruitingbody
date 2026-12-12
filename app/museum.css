@@ -17781,3 +17781,19 @@ html[data-daylight="blue"] .vestibule-arrival::after {
 .archive-work[data-work-id="body-of-water"] > .catalog-grid--uniform .catalog-thumb {
   --fit-edge: 9999px;
 }
+
+/* BODY OF WATER — the final edit (December 2026, as submitted to Blue Sky):
+   frame 9, under the water, is the one vertical. Hang it as a portrait, its
+   height capped like the others, so it reads as a pause before the return. */
+@media (min-width: 681px) {
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="9"] {
+    width: min(46vw, calc(94vh * 9 / 16), 40rem) !important;
+    transform: translateX(6vw) !important;
+  }
+}
+
+@media (max-width: 680px) {
+  .water-room-installation .art-sequence .artwork-image[data-artwork-index="9"] {
+    width: min(72vw, calc(94vh * 9 / 16)) !important;
+  }
+}
