@@ -133,17 +133,40 @@ export const redThreadRetired: Artwork = {
   alt: "Red Thread, earlier closing frame: the figure dissolving as the thread runs toward the camera.",
 };
 
-// Body of Water: the first frame 03 was withdrawn (it had been upscaled).
-// 03-v2 is the artist's re-edit from a file that was never upscaled,
-// hung in the same position (October 2026).
-// October 20: 01, 05 and 07 replaced with the artist's re-exports closer to the
-// originals (the earlier files showed upscaler/denoise texture at full size).
-// October 22: the underwater frame (04) moves to the Archive's further work;
-// with Threshold now about the waterline seen from below, it belongs there.
-export const bodyOfWaterWorks: Artwork[] = ["01-v2", "02", "03-v2", "05-v2", "06", "07-v2", "08"].map(
+// Body of Water: the waterline edit (December 2026), as submitted to Blue Sky's
+// Pacific Northwest Drawers. Ten frames from phone video, the camera held at the
+// surface of the Columbia so each frame splits between air and river. Lightly
+// colour-graded, otherwise unaltered. Sequence: a distant head behind the swell,
+// surfacing and reflection, the mirrored float, the floating body over its
+// shadow, the body as horizon, breast and ridge, under the water (the one
+// vertical frame), and the return with the long reflection.
+// The earlier black-and-white edit moves to the Archive (bodyOfWaterEarlierWorks).
+const bodyOfWaterAlts = [
+  "A distant head just above the water, the river swelling toward the camera, the gorge behind.",
+  "Shoulders above the waterline, the reflection below, a single bright shape drifting under the surface.",
+  "A wet face close above the surface, looking into the camera, its reflection a long broken column beneath.",
+  "The mouth at the waterline, the face blurred above and its reflection gathered below.",
+  "Floating on her back, body and face mirrored upside down in the surface, the gorge reflected too.",
+  "Floating with eyes closed, face and breast in a haze of light, a dark shadow beneath in the river.",
+  "Up close at the surface, the profile and body become a soft horizon against the sky.",
+  "At the waterline, a breast rising against the forested ridge, light moving through the water below.",
+  "Under the water, the body and hair in green river light, the surface rippling above.",
+  "Looking back at the camera from the water, a long reflection below, a knee rising like a hill at the edge.",
+];
+export const bodyOfWaterWorks: Artwork[] = bodyOfWaterAlts.map((alt, i) => ({
+  src: `/art/body-of-water/body-of-water-final-${String(i + 1).padStart(2, "0")}.jpg`,
+  alt: `Body of Water, image ${i + 1} of 10. ${alt}`,
+}));
+
+// The earlier Body of Water edit (2024-2025), black and white, now in the Archive.
+// History: the first frame 03 was withdrawn (it had been upscaled); 03-v2 is the
+// artist's re-edit. October 20: 01, 05 and 07 replaced with re-exports closer to
+// the originals. October 22: the underwater frame (04) moved to further work.
+export const bodyOfWaterEarlierWorks: Artwork[] = ["01-v2", "02", "03-v2", "05-v2", "06", "07-v2", "08"].map(
   (n, i) => ({
     src: `/art/body-of-water/body-of-water-${n}.jpg`,
-    alt: `Body of Water, image ${i + 1} of 7.`,
+    alt: `Body of Water, earlier black-and-white edit, image ${i + 1} of 7.`,
+    ...(i === 0 ? { breakBefore: true } : {}),
   }),
 );
 
